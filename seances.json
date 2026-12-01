@@ -256,6 +256,78 @@
   "cadence": null
  },
  {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 0,
+  "min": 10.0,
+  "debut_pct": 50.0,
+  "fin_pct": 70.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 1,
+  "min": 5.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 2,
+  "min": 10.0,
+  "debut_pct": 82.0,
+  "fin_pct": 82.0,
+  "cadence": 62
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 3,
+  "min": 5.0,
+  "debut_pct": 60.0,
+  "fin_pct": 60.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 4,
+  "min": 10.0,
+  "debut_pct": 82.0,
+  "fin_pct": 82.0,
+  "cadence": 62
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 5,
+  "min": 5.0,
+  "debut_pct": 60.0,
+  "fin_pct": 60.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 6,
+  "min": 10.0,
+  "debut_pct": 82.0,
+  "fin_pct": 82.0,
+  "cadence": 62
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 7,
+  "min": 10.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Force-endurance 3x10",
+  "ordre": 8,
+  "min": 10.0,
+  "debut_pct": 55.0,
+  "fin_pct": 45.0,
+  "cadence": null
+ },
+ {
   "seance": "AR B1 - Force-endurance 4x6",
   "ordre": 0,
   "min": 10.0,
@@ -458,6 +530,70 @@
  {
   "seance": "AR B1 - Z2 continu 45",
   "ordre": 2,
+  "min": 5.0,
+  "debut_pct": 55.0,
+  "fin_pct": 45.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 0,
+  "min": 10.0,
+  "debut_pct": 50.0,
+  "fin_pct": 65.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 1,
+  "min": 10.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 2,
+  "min": 10.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 3,
+  "min": 10.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 4,
+  "min": 10.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 5,
+  "min": 10.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 6,
+  "min": 10.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 75",
+  "ordre": 7,
   "min": 5.0,
   "debut_pct": 55.0,
   "fin_pct": 45.0,

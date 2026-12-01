@@ -1,0 +1,41 @@
+<workout_file>
+  <author>Amedee Railleur</author>
+  <name>AR B1 - Z2 continu 75</name>
+  <description>75 min. 10 min echauffement, 30 min a 65% FTP puis 30 min a 68% FTP, 5 min retour au calme. Cadence 85-95 rpm. Plafond FC 164 sur les portions a 90 rpm : baisser l'ERG de 5 W au-dela. Se lever 15-20 s toutes les 10 min (confort selle). NUTRITION. Avant : repas 2-3 h avant ou collation 1 h avant, jamais a jeun ; repas leger si seance apres le dejeuner. Pendant : 750 ml eau + electrolytes ; 1 pate de fruits vers 40 min si dernier repas > 3 h. Boire 2-3 gorgees toutes les 10 min (rappels a l'ecran). Apres : collation proteines + glucides dans l'heure ou repas. Routine Post Velo.</description>
+  <sportType>bike</sportType>
+  <tags><tag name="BLOC1"/></tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.50" PowerHigh="0.65">
+      <textevent timeoffset="10" message="Echauffement progressif, ventilo ON"/>
+      <textevent timeoffset="300" message="HYDRATATION : 2-3 gorgees"/>
+    </Warmup>
+    <SteadyState Duration="600" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Z2 a 65% FTP. FC > 164 ? Baisse l'ERG de 5 W"/>
+      <textevent timeoffset="480" message="Leve-toi 15-20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="600" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Boire 2-3 gorgees"/>
+      <textevent timeoffset="480" message="Leve-toi 15-20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="600" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Boire 2-3 gorgees"/>
+      <textevent timeoffset="480" message="Leve-toi 15-20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="600" Power="0.68" Cadence="90">
+      <textevent timeoffset="10" message="68% FTP. Pate de fruits si dernier repas > 3 h"/>
+      <textevent timeoffset="480" message="Leve-toi 15-20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="600" Power="0.68" Cadence="90">
+      <textevent timeoffset="10" message="Boire 2-3 gorgees. FC sous 164 ?"/>
+      <textevent timeoffset="480" message="Leve-toi 15-20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="600" Power="0.68" Cadence="90">
+      <textevent timeoffset="10" message="Dernier bloc Z2 : boire 2-3 gorgees"/>
+      <textevent timeoffset="480" message="Leve-toi 15-20 s (selle)"/>
+    </SteadyState>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.45">
+      <textevent timeoffset="5" message="Retour au calme. Finis ton bidon"/>
+      <textevent timeoffset="120" message="Apres : proteines + glucides dans l'heure. Routine Post Velo"/>
+    </Cooldown>
+  </workout>
+</workout_file>

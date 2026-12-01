@@ -55,7 +55,29 @@ def parse(path):
             for _ in range(n):
                 segs += [on, off]
             groups.append((n, [on, off]))
-    return root.findtext("name"), segs, groups
+    return root.findtext("name"), segs, compact(groups)
+
+
+def compact(groups):
+    """Regroupe les etapes identiques consecutives et les paires (bloc, recup) repetees."""
+    out = []
+    for n, gr in groups:
+        if out and len(gr) == 1 and out[-1][1] == gr:
+            out[-1] = (out[-1][0] + n, gr)
+        else:
+            out.append((n, gr))
+    res, i = [], 0
+    while i < len(out):
+        n, gr = out[i]
+        if n == 1 and len(gr) == 1 and i + 1 < len(out) and out[i + 1][0] == 1 and len(out[i + 1][1]) == 1:
+            pair, k = gr + out[i + 1][1], 1
+            while i + 2 * k + 1 < len(out) and out[i + 2 * k][1] + out[i + 2 * k + 1][1] == pair \
+                    and out[i + 2 * k][0] == 1 and out[i + 2 * k + 1][0] == 1:
+                k += 1
+            if k > 1:
+                res.append((k, pair)); i += 2 * k; continue
+        res.append((n, gr)); i += 1
+    return res
 
 
 def fmt(m):
@@ -100,6 +122,8 @@ def render(path, ftp, out):
     ax.axhline(0, color="#bbb", lw=1)
 
     y = 0.33
+    step = 0.055 if len(groups) <= 6 else 0.045
+    fs = 10 if len(groups) <= 6 else 9
     for n, gr in groups:
         def one(s):
             d, a, b, cad = s
@@ -109,8 +133,8 @@ def render(path, ftp, out):
         col = zone(max(max(s[1], s[2]) for s in gr))[2]
         fig.patches.append(FancyBboxPatch((0.04, y - 0.012), 0.006, 0.032, transform=fig.transFigure,
                                           boxstyle="round,pad=0,rounding_size=0.002", fc=col, ec="none"))
-        fig.text(0.055, y, txt, fontsize=10, color="#222", va="bottom")
-        y -= 0.055
+        fig.text(0.055, y, txt, fontsize=fs, color="#222", va="bottom")
+        y -= step
 
     fig.text(0.70, 0.33, "Temps par zone", fontsize=10, color="#666", va="bottom")
     zmax = max(max(zmin.values()), 1)
