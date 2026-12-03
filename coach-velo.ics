@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:20261111-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:🚴 Sortie entre amis 75 km / 780 m D+ (Versailles)
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261112-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:🧘 Gainage 15 min (Recover) – pas de vélo
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261113-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:🧘 Mobilité douce 20 min (Recover)
@@ -43,7 +43,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261114-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:🧪 Ramp test Zwift + mobilité 10 min après
@@ -55,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261116-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:🧘 Mobilité douce 20 min (Recover)
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261117-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:🧪 Test LTHR vélo 30 min + mobilité 10 min après
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261118-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:🟢 Récup 30–40 min Z1 (facultatif) + mobilité 10 min
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261120-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:🚴 HT 45 min – AR B1 Z2 continu 45
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261123-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:🧘 Mobilité 20 min (Recover)
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261124-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:🚴 HT 60–75 min – AR B1 Endurance cadence 68
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261125-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:🚴 HT 75 min – AR B1 Force-endurance 4x6
@@ -142,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261126-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:🚴 HT 75 min Z2 – AR B1 Z2 continu 45 + 30 min ride libre
@@ -157,7 +157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261127-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:💪 Renfo 20 min – Glute and Core Strength (Recover)
@@ -166,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261128-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🧘 Gainage 15 min + footing facile optionnel (canal du Midi)
@@ -178,7 +178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261130-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:🧘 Mobilité 20 min (Recover)
@@ -187,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261201-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:🚴 HT 60 min – AR B1 Endurance cadence 70
@@ -200,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261202-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:💪 Renfo 20 min – Glute and Core Strength (Recover)
@@ -210,7 +210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261203-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:🚴 HT 75 min – AR B1 Force-endurance 4x8
@@ -224,7 +224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261204-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🧘 Gainage 15 min – Core with Heather Maclean (Recover)
@@ -233,7 +233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261205-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:🚴 Sortie longue 2h45 Z2 (extérieur)
@@ -244,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261206-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🚴 HT 45 min – AR B1 Z2 continu 45
@@ -256,7 +256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261207-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:💪 Renfo B 20 min + étirements 7 min (Recover)
@@ -267,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261208-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:🚴 HT 75 min – AR B1 Force-endurance 3x10
@@ -284,7 +284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🧘 Gainage 15 min – Core with Heather Maclean (Recover)
@@ -293,7 +293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🚴 Sortie Z2 2h (extérieur)
@@ -305,7 +305,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🧘 Mobilité 20 min (Recover)
@@ -315,13 +315,191 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213-coach@amedee-coach
-DTSTAMP:20261201T174013Z
+DTSTAMP:20261203T130220Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🧘 Optionnel : mobilité 7 min ou renfo A 20 min (Recover)
 DESCRIPTION:Retour de Londres. Selon la fatigue du voyage : Light stretchin
  g and bodyweight mobility (7 min) ou Glute and Core Strength (20 min, renf
  o A).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🚴 HT 75 min – AR B1 Z2 continu 75
+DESCRIPTION:Semaine 4 (charge).\nZwift > Custom Workouts : AR B1 - Z2 conti
+ nu 75.\n30 min à 65 % FTP (≈ 143 W) puis 30 min à 68 % (≈ 150 W), 90
+  rpm. FC < 164 à 90 rpm, sinon ERG −5 W.\nSe lever 15–20 s toutes les
+  5–10 min.\nNutrition : repas 2–3 h avant ou collation 1 h avant. Pend
+ ant : 750 ml eau + électrolytes ; 1 pâte de fruits vers 40 min si dernie
+ r repas > 3 h. Après : protéines + glucides dans l'heure.\nAprès : rout
+ ine Post-vélo 10 min (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🚴 HT 75 min – AR B1 Force-endurance 3x10 (ou 4x8)
+DESCRIPTION:Zwift > Custom Workouts : AR B1 - Force-endurance 3x10 si la s
+ éance du 08/12 est bien passée (3 × 10 min à 82 % FTP ≈ 180 W), sino
+ n AR B1 - Force-endurance 4x8 (4 × 8 min à 80 % ≈ 176 W).\n60–65 rpm
+  assis. FC > 170 sur un bloc : ERG −5 W. Se lever à chaque récup.\nNut
+ rition : repas 2–3 h avant ou collation 1 h avant. Pendant : 750 ml avec
+  30 g de glucides, ou eau + électrolytes + 1 gel à la 2e récup. Après 
+ : protéines + glucides dans l'heure.\nAprès : routine Post-vélo 10 min 
+ (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:💪 Renfo B 20 min + gainage 15 min (Recover)
+DESCRIPTION:Recover : Bodyweight strength for cyclists (20 min, renfo B) pu
+ is Core with Heather Maclean (15 min). Pas de vélo.\nTempo contrôlé : 2
+  s descente / 1 s pause / 2 s montée.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🚴 Sortie longue 3h Z2 (extérieur) – ou vendredi selon météo
+DESCRIPTION:Z2 stricte : 121–160 W, FC < 167, montées en petit braquet, 
+ pas de chasse aux segments.\nNutrition : 40–60 g de glucides/h dès le d
+ épart (2 bidons dont 1 glucidique + barres ou pâtes de fruits).\nMétéo
+  meilleure vendredi : inverser avec la séance du 18.\nPluie les deux jour
+ s : HT 75 min « AR B1 - Z2 continu 75 » + 30 min footing facile.\nAprès
+  : routine Post-vélo 10 min (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🚴 HT 45 min – AR B1 Z2 continu 45 (optionnel) ou mobilité 20 
+ min
+DESCRIPTION:Selon la fatigue après la sortie longue et les préparatifs du
+  voyage.\nZwift > Custom Workouts : AR B1 - Z2 continu 45 (30 min à 65 % 
+ FTP), sinon Recover : Post ride full body stretch and roll (20 min).\nNutr
+ ition : jamais à jeun ; 500–750 ml eau + électrolytes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🏃 Footing très facile 20–30 min
+DESCRIPTION:En voyage, lendemain d'arrivée : le matin, à la lumière du j
+ our, pour se caler sur l'heure locale.\nAllure conversationnelle, marche a
+ utorisée.\nAprès : routine Post-vélo (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:💪 Renfo A 20 min – Glute and Core Strength (Recover)
+DESCRIPTION:Tempo contrôlé. Activités libres en bonus (nage, paddle…),
+  à enregistrer sur la montre.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🏃 Footing facile 30–45 min
+DESCRIPTION:Avant 8 h ou après 17 h (chaleur). Test de la parole plutôt q
+ ue plafond FC, marche autorisée.\nSable dur uniquement (sable mou ≤ 15 
+ min). 500 ml + électrolytes après.\nJamais 2 jours de course de suite, j
+ amais plus de 45 min.\nAprès : routine Post-vélo (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🏃 Footing facile 30–45 min
+DESCRIPTION:Mêmes consignes : avant 8 h ou après 17 h, test de la parole,
+  sable dur, électrolytes après.\nAprès : routine Post-vélo (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🧘 Optionnel : gainage 15 min – Core with Heather Maclean (Reco
+ ver)
+DESCRIPTION:Gainage sans jambes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:🏃 Optionnel : footing facile 30–40 min
+DESCRIPTION:4e footing de la semaine, le matin avant le vol retour.\nMêmes
+  consignes de chaleur. Après : routine Post-vélo (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🧘 Mobilité 20 min + marche 30 min
+DESCRIPTION:Retour de voyage (vol de nuit). L'après-midi : Recover Post ri
+ de full body stretch and roll (20 min) + 30 min de marche dehors à la lum
+ ière du jour.\nPas de renfo.\nZwift « Z1 Recup » (38 min, FC < 151) seu
+ lement si au moins 4–5 h de sommeil dans l'avion et FC repos normale.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🚴 HT 45 min – AR B1 Z2 continu 45 (reprise)
+DESCRIPTION:Zwift > Custom Workouts : AR B1 - Z2 continu 45.\n30 min à 65 
+ % FTP (≈ 143 W). FC attendue ~+5 bpm après 9 jours sans vélo et le dé
+ calage horaire : la FC prime (Z2 < 167, ERG −5 W si > 164).\nNutrition :
+  jamais à jeun ; 500–750 ml eau + électrolytes.\nAprès : routine Post
+ -vélo 10 min (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🚴 HT 75 min – AR B1 Z2 continu 75 (ou 2 h dehors)
+DESCRIPTION:Zwift > Custom Workouts : AR B1 - Z2 continu 75 (30 min à 65 %
+  puis 30 min à 68 %, FC < 164 à 90 rpm).\nOu 2 h en Z2 dehors si sec : 1
+ 21–160 W, FC < 167, 40 g de glucides/h.\nAprès : routine Post-vélo 10 
+ min (Recover).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-coach@amedee-coach
+DTSTAMP:20261203T130220Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:💪 Renfo A 20 min – Glute and Core Strength (Recover)
+DESCRIPTION:Pas de vélo (pas de 3e jour consécutif, veille de départ).
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
