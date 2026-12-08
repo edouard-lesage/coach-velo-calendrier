@@ -1,0 +1,75 @@
+<workout_file>
+  <author>Amedee Railleur</author>
+  <name>AR B1 - Z2 continu 90</name>
+  <description>90 min. Equivalent HT d'une sortie Z2 de 2 h dehors. 10 min echauffement, 25 min a 65% FTP, 25 min a 68% FTP avec 3 x 2 min a 70 rpm, 25 min a 66% FTP, 5 min retour au calme. Plafond FC 164 sur les portions a 90 rpm : baisser l'ERG de 5 W au-dela. Se lever 20 s toutes les 10 min (confort selle). NUTRITION. Avant : repas 2-3 h avant ou collation 1 h avant, jamais a jeun. Pendant : 750 ml-1 L avec electrolytes, 30-40 g de glucides/h (bidon glucidique ou pate de fruits a 30 et 60 min). Boire 2-3 gorgees toutes les 10 min (rappels a l'ecran). Apres : proteines + glucides dans l'heure. Routine Post Velo.</description>
+  <sportType>bike</sportType>
+  <tags><tag name="BLOC1"/></tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.50" PowerHigh="0.65">
+      <textevent timeoffset="10" message="Echauffement progressif, ventilo ON"/>
+      <textevent timeoffset="300" message="HYDRATATION : 2-3 gorgees"/>
+    </Warmup>
+    <SteadyState Duration="300" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Bloc 1 : Z2 a 65% FTP. FC > 164 ? ERG -5 W"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Boire 2-3 gorgees"/>
+      <textevent timeoffset="240" message="Leve-toi 20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="FC sous 164 ? Sinon ERG -5 W"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Boire 2-3 gorgees"/>
+      <textevent timeoffset="240" message="Leve-toi 20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Pate de fruits ou gorgees de bidon glucidique"/>
+    </SteadyState>
+    <SteadyState Duration="360" Power="0.68" Cadence="90">
+      <textevent timeoffset="10" message="Bloc 2 : 68% FTP a 90 rpm"/>
+      <textevent timeoffset="300" message="Leve-toi 20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="120" Power="0.68" Cadence="70">
+      <textevent timeoffset="5" message="2 min a 70 rpm, assis, gainage"/>
+    </SteadyState>
+    <SteadyState Duration="360" Power="0.68" Cadence="90">
+      <textevent timeoffset="10" message="Retour a 90 rpm. Boire 2-3 gorgees"/>
+      <textevent timeoffset="300" message="Leve-toi 20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="120" Power="0.68" Cadence="70">
+      <textevent timeoffset="5" message="2 min a 70 rpm, assis, gainage"/>
+    </SteadyState>
+    <SteadyState Duration="360" Power="0.68" Cadence="90">
+      <textevent timeoffset="10" message="Retour a 90 rpm. Boire 2-3 gorgees"/>
+      <textevent timeoffset="300" message="Leve-toi 20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="120" Power="0.68" Cadence="70">
+      <textevent timeoffset="5" message="2 min a 70 rpm, assis, gainage"/>
+    </SteadyState>
+    <SteadyState Duration="60" Power="0.68" Cadence="90">
+      <textevent timeoffset="5" message="Fin du bloc 2, boire"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.66" Cadence="90">
+      <textevent timeoffset="10" message="Bloc 3 : 66% FTP. Pate de fruits ou bidon glucidique"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.66" Cadence="90">
+      <textevent timeoffset="10" message="Boire 2-3 gorgees"/>
+      <textevent timeoffset="240" message="Leve-toi 20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.66" Cadence="90">
+      <textevent timeoffset="10" message="FC sous 164 ? Sinon ERG -5 W"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.66" Cadence="90">
+      <textevent timeoffset="10" message="Boire 2-3 gorgees"/>
+      <textevent timeoffset="240" message="Leve-toi 20 s (selle)"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.66" Cadence="90">
+      <textevent timeoffset="10" message="Dernier bloc Z2, finis ton bidon"/>
+    </SteadyState>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.45">
+      <textevent timeoffset="5" message="Retour au calme"/>
+      <textevent timeoffset="120" message="Apres : proteines + glucides dans l'heure. Routine Post Velo"/>
+    </Cooldown>
+  </workout>
+</workout_file>

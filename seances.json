@@ -598,5 +598,157 @@
   "debut_pct": 55.0,
   "fin_pct": 45.0,
   "cadence": null
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 0,
+  "min": 10.0,
+  "debut_pct": 50.0,
+  "fin_pct": 65.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 1,
+  "min": 5.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 2,
+  "min": 5.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 3,
+  "min": 5.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 4,
+  "min": 5.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 5,
+  "min": 5.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 6,
+  "min": 6.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 7,
+  "min": 2.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 70
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 8,
+  "min": 6.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 9,
+  "min": 2.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 70
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 10,
+  "min": 6.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 11,
+  "min": 2.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 70
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 12,
+  "min": 1.0,
+  "debut_pct": 68.0,
+  "fin_pct": 68.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 13,
+  "min": 5.0,
+  "debut_pct": 66.0,
+  "fin_pct": 66.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 14,
+  "min": 5.0,
+  "debut_pct": 66.0,
+  "fin_pct": 66.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 15,
+  "min": 5.0,
+  "debut_pct": 66.0,
+  "fin_pct": 66.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 16,
+  "min": 5.0,
+  "debut_pct": 66.0,
+  "fin_pct": 66.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 17,
+  "min": 5.0,
+  "debut_pct": 66.0,
+  "fin_pct": 66.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B1 - Z2 continu 90",
+  "ordre": 18,
+  "min": 5.0,
+  "debut_pct": 55.0,
+  "fin_pct": 45.0,
+  "cadence": null
  }
 ]
