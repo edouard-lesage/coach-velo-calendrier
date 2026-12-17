@@ -1,0 +1,55 @@
+<workout_file>
+  <author>Amedee Railleur</author>
+  <name>AR B2 - Comparaison Assioma HT</name>
+  <description>51 min. Comparaison des puissances Assioma (pedales, enregistrees par le Bolt) et JetBlack Victory (HT, enregistre par Zwift). AVANT : Assioma montees sur le velo du HT (longueur de manivelle reglee dans l'app Favero), pedales dans la piece depuis 15 min, zero offset manuel (app Favero ou Bolt) manivelle a l'arret, pieds decroches. Zwift : puissance + resistance = Victory uniquement. Bolt : capteur de puissance = Assioma, meme ceinture cardio. Lancer le Bolt puis la seance Zwift dans la foulee. ERG ON. 10 min echauffement, 4 paliers de 5 min a 55/65/75/85% FTP a 90 rpm, 3 min recup, 3 x 3 min a 70% FTP a 70/90/100 rpm, 2 x 1 min en danseuse a 70%, 5 min retour au calme. Rester assis et regulier sauf consigne. NUTRITION. Avant : repas 2-3 h avant ou collation 1 h avant, jamais a jeun. Pendant : 500-750 ml eau + electrolytes. Apres : proteines + glucides dans l'heure. Routine Post Velo.</description>
+  <sportType>bike</sportType>
+  <tags><tag name="BLOC2"/><tag name="TEST"/></tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.50" PowerHigh="0.65">
+      <textevent timeoffset="10" message="Bolt lance sur les Assioma ? Zwift sur le HT ? ERG ON"/>
+      <textevent timeoffset="300" message="HYDRATATION : 2-3 gorgees"/>
+      <textevent timeoffset="540" message="Paliers dans 1 min : 90 rpm, assis, regulier"/>
+    </Warmup>
+    <SteadyState Duration="300" Power="0.55" Cadence="90">
+      <textevent timeoffset="10" message="Palier 1 : 55% FTP a 90 rpm, assis"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.65" Cadence="90">
+      <textevent timeoffset="10" message="Palier 2 : 65% FTP a 90 rpm"/>
+      <textevent timeoffset="60" message="Boire 2-3 gorgees maintenant (pas en fin de palier)"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.75" Cadence="90">
+      <textevent timeoffset="10" message="Palier 3 : 75% FTP a 90 rpm"/>
+    </SteadyState>
+    <SteadyState Duration="300" Power="0.85" Cadence="90">
+      <textevent timeoffset="10" message="Palier 4 : 85% FTP a 90 rpm, reste assis"/>
+    </SteadyState>
+    <SteadyState Duration="180" Power="0.50">
+      <textevent timeoffset="5" message="Recup 3 min : boire, leve-toi 20 s"/>
+    </SteadyState>
+    <SteadyState Duration="180" Power="0.70" Cadence="70">
+      <textevent timeoffset="5" message="70% FTP a 70 rpm, assis"/>
+    </SteadyState>
+    <SteadyState Duration="180" Power="0.70" Cadence="90">
+      <textevent timeoffset="5" message="70% FTP a 90 rpm"/>
+    </SteadyState>
+    <SteadyState Duration="180" Power="0.70" Cadence="100">
+      <textevent timeoffset="5" message="70% FTP a 100 rpm, bassin stable"/>
+    </SteadyState>
+    <SteadyState Duration="60" Power="0.50">
+      <textevent timeoffset="5" message="Recup 1 min, boire"/>
+    </SteadyState>
+    <SteadyState Duration="60" Power="0.70">
+      <textevent timeoffset="5" message="Danseuse 1 min, pedalage rond et regulier"/>
+    </SteadyState>
+    <SteadyState Duration="60" Power="0.70">
+      <textevent timeoffset="5" message="Assis 1 min"/>
+    </SteadyState>
+    <SteadyState Duration="60" Power="0.70">
+      <textevent timeoffset="5" message="Danseuse 1 min"/>
+    </SteadyState>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.40">
+      <textevent timeoffset="5" message="Retour au calme. Arrete le Bolt a la fin de Zwift"/>
+      <textevent timeoffset="120" message="Apres : proteines + glucides dans l'heure. Routine Post Velo"/>
+    </Cooldown>
+  </workout>
+</workout_file>

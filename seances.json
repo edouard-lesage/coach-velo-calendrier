@@ -750,5 +750,117 @@
   "debut_pct": 55.0,
   "fin_pct": 45.0,
   "cadence": null
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 0,
+  "min": 10.0,
+  "debut_pct": 50.0,
+  "fin_pct": 65.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 1,
+  "min": 5.0,
+  "debut_pct": 55.0,
+  "fin_pct": 55.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 2,
+  "min": 5.0,
+  "debut_pct": 65.0,
+  "fin_pct": 65.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 3,
+  "min": 5.0,
+  "debut_pct": 75.0,
+  "fin_pct": 75.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 4,
+  "min": 5.0,
+  "debut_pct": 85.0,
+  "fin_pct": 85.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 5,
+  "min": 3.0,
+  "debut_pct": 50.0,
+  "fin_pct": 50.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 6,
+  "min": 3.0,
+  "debut_pct": 70.0,
+  "fin_pct": 70.0,
+  "cadence": 70
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 7,
+  "min": 3.0,
+  "debut_pct": 70.0,
+  "fin_pct": 70.0,
+  "cadence": 90
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 8,
+  "min": 3.0,
+  "debut_pct": 70.0,
+  "fin_pct": 70.0,
+  "cadence": 100
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 9,
+  "min": 1.0,
+  "debut_pct": 50.0,
+  "fin_pct": 50.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 10,
+  "min": 1.0,
+  "debut_pct": 70.0,
+  "fin_pct": 70.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 11,
+  "min": 1.0,
+  "debut_pct": 70.0,
+  "fin_pct": 70.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 12,
+  "min": 1.0,
+  "debut_pct": 70.0,
+  "fin_pct": 70.0,
+  "cadence": null
+ },
+ {
+  "seance": "AR B2 - Comparaison Assioma HT",
+  "ordre": 13,
+  "min": 5.0,
+  "debut_pct": 55.0,
+  "fin_pct": 40.0,
+  "cadence": null
  }
 ]
